@@ -39,4 +39,4 @@ Change the `1` to the node number you want (for example `NODE = 3`), save, and t
 ---
 
 Made with care by **Thomas de Hemptinne**, Digital & Film Colorist, Brussels.
-Need a colorist for your next project? 👉 [thomasdehemptinne.com](https://thomasdehemptinne.com)
+[thomasdehemptinne.com](https://thomasdehemptinne.com)
