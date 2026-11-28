@@ -34,7 +34,7 @@ Change the `1` to the node number you want (for example `NODE = 3`), save, and t
 - Titles, generators and clips without that node are simply skipped.
 - The node is **disabled, not deleted**: run the other script and everything comes back.
 
-📄 **[Download the PDF guide](Resolve_Node_Toggle_Scripts.pdf)**: install, change the node, toggle several nodes at once.
+📄 **[Download the PDF guide](Resolve_Node_Toggle_Scripts_TH.pdf)**: install, change the node, toggle several nodes at once.
 
 ---
 
